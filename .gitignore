@@ -1,0 +1,9 @@
+node_modules/
+dist/
+consumer-bridge/
+.gradle/
+build/
+.mimosa/
+.idea/
+/.agent/
+/run/

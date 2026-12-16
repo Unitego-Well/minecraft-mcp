@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "xyz.langyo.minecraft.mcp.mod.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FramerateLimitTrackerMixin",
+    "MouseCaptureMixin",
+    "KeyboardClipboardMixin",
+    "WindowMixin",
+    "ExternalLinkMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
